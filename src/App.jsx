@@ -2,7 +2,7 @@
 import { useState, useRef, useEffect } from "react";
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api/chat";
+const API_URL = "https://tsmk-ai.onrender.com/api/chat";
 const NAME_STORAGE_KEY = "tsmk_ai_conversation_name";
 
 // Detect clear assistant-name change commands.
